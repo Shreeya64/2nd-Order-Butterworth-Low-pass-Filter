@@ -1,0 +1,26 @@
+
+# Vivado generated files
+.Xil/
+*.jou
+*.log
+*.str
+*.wdb
+*.wcfg
+xsim.dir/
+*.cache/
+*.runs/
+*.sim/
+*.hw/
+
+# MATLAB generated files
+*.asv
+*.m~
+slprj/
+
+# Temporary files
+*.tmp
+*.bak
+
+# Operating system files
+Thumbs.db
+.DS_Store
