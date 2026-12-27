@@ -19,8 +19,8 @@ module lpf_butter_tb;
         xn=0;
         #20;
         rst=0;
-        fin= $fopen("D:/Engineering/Projects/FIR fiter/input.txt","r");
-        fout= $fopen("D:/Engineering/Projects/FIR fiter/output_v.txt","w");
+        fin= $fopen("D:/Engineering/Projects/FIR fiter/input_v.txt","r"); // this is the path of input folder in my system
+        fout= $fopen("D:/Engineering/Projects/FIR fiter/output_v.txt","w"); // this is the path of output folder in my system
         if (fin==0)
         begin
             $display("ERROR: File not found");
@@ -36,7 +36,7 @@ module lpf_butter_tb;
                 xn=xi;
                 @(negedge clk);
                 $fdisplay(fout, "%0d", yn);
-                $fflush(fout);
+                $fflush(fout); //this command write the output for every input value even if simulation has ended
             end
             $fclose(fin);
             $fclose(fout);
