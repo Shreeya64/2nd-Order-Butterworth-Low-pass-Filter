@@ -2,7 +2,7 @@
 ## Overview
 Implementation of a 2nd-order Butterworth low-pass filter
 with a cutoff frequency of 500 Hz and sampling frequency
-of 2 kHz. 
+of 2 kHz in verilog. Generated the sample rate from the 100 MHz clock with a counter-based enable pulse. This keeps the design in a single clock domain, avoiding a derived clock. The coefficients came from MATLAB, and a counter-based sample enable sets the 2 kHz rate. The design was verified with a bit-exact MATLAB model and a file-based testbench
 
 ## Design Specifications
 - Filter: 2nd-order Butterworth LPF
